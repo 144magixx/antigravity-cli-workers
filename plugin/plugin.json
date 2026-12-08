@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cli-workers",
+  "displayName": "CLI Workers 监控台 (Codex & Claude Code)",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "description": "将本地 Codex CLI 与 Claude Code CLI 封装为交互式 tmux 驱动的 MCP 工具（支持工具模式与传话者模式），并内置 Antigravity 原生只读中文监控面板，可直接在侧边栏实时查看完整遥测与官方交互式 CLI 界面。",
+  "author": {
+    "name": "144magixx",
+    "url": "https://github.com/144magixx"
+  },
+  "homepage": "https://github.com/144magixx/antigravity-cli-workers",
+  "repository": "https://github.com/144magixx/antigravity-cli-workers",
+  "license": "MIT",
+  "keywords": [
+    "antigravity",
+    "plugin",
+    "sidecar",
+    "mcp",
+    "codex",
+    "claude-code",
+    "tmux",
+    "monitor"
+  ],
+  "suggestedPrompts": [
+    "打开 CLI Workers 监控台查看实时状态和官方 CLI 界面",
+    "列出当前 Codex CLI 和 Claude Code CLI 配置的可用模型与思考档位",
+    "切换传话者模式，选择 opus 5.5 作为本次会话的模型"
+  ]
+}

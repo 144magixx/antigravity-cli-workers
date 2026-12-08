@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cli-workers": {
+      "command": "{{NODE_BIN}}",
+      "args": [
+        "{{SERVER_ENTRY}}"
+      ],
+      "env": {
+        "CODEX_BIN": "{{CODEX_BIN}}",
+        "CLAUDE_BIN": "{{CLAUDE_BIN}}",
+        "TMUX_BIN": "{{TMUX_BIN}}"
+      }
+    }
+  }
+}

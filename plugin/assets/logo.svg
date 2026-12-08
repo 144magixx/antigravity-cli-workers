@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="disc" x1="24" y1="14" x2="104" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1B2434"/>
+      <stop offset="1" stop-color="#0E141E"/>
+    </linearGradient>
+    <linearGradient id="glyph" x1="34" y1="44" x2="96" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#5B9CF6"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="64" y1="14" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="50" fill="url(#disc)"/>
+  <circle cx="64" cy="64" r="49.5" stroke="url(#rim)" stroke-width="1"/>
+  <!-- Terminal prompt ">_" -->
+  <path d="M38 48 L56 62 L38 76" stroke="url(#glyph)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="62" y="72" width="28" height="7" rx="3.5" fill="url(#glyph)"/>
+  <!-- Dual worker indicators (Claude & Codex) -->
+  <rect x="50" y="91" width="11" height="4" rx="2" fill="#34D399" opacity="0.85"/>
+  <rect x="67" y="91" width="11" height="4" rx="2" fill="#5B9CF6" opacity="0.85"/>
+</svg>
